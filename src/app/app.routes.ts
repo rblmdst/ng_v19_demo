@@ -1,3 +1,24 @@
 import { Routes } from '@angular/router';
+import { DishListComponent } from './dish/containers/dish-list/dish-list.component';
+import { DishDiscountComponent } from './dish/containers/dish-discount/dish-discount.component';
+import { DishEditComponent } from './dish/containers/dish-edit/dish-edit.component';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+  { path: '', pathMatch: 'full', redirectTo: 'dishes' },
+  {
+    path: 'dishes',
+    children: [
+      { path: '', component: DishListComponent, title: 'List of dishes' },
+      {
+        path: 'edit/:dishId',
+        component: DishEditComponent,
+        title: 'Update dish',
+      },
+      {
+        path: 'discount',
+        component: DishDiscountComponent,
+        title: 'Discounts check',
+      },
+    ],
+  },
+];

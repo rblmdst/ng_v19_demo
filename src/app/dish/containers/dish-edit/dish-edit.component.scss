@@ -1,0 +1,15 @@
+.error-block,
+.loading-block {
+  max-width: 500px;
+  padding: 20px;
+  margin: 15px auto;
+  text-align: center;
+  font-size: 2rem;
+}
+.error-block {
+  color: #f44336;
+}
+
+.loading-block {
+  color: #0bab9c;
+}
