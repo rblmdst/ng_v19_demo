@@ -1,0 +1,23 @@
+<!-- Table -->
+<table class="table">
+  <thead>
+    <tr>
+      <td>Name</td>
+      <td>Category</td>
+      <td></td>
+    </tr>
+  </thead>
+  @for (dish of dishes; track dish.id) {
+  <tr>
+    <td>{{ dish.name }}</td>
+    <td>{{ dish.category.name }}</td>
+    <td>
+      <button data-testId="edit-btn" (click)="onEdit(dish.id)">Edit</button>
+      <button data-testId="delete-btn" (click)="onDelete(dish)">Delete</button>
+      <button data-testId="details-btn" (click)="onDetails(dish.id)">
+        Details
+      </button>
+    </td>
+  </tr>
+  }
+</table>

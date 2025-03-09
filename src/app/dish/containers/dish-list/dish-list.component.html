@@ -1,0 +1,17 @@
+<h1 class="page-title">List of dishes</h1>
+
+<div class="content-wrapper">
+  <app-dish-filter></app-dish-filter>
+  <!-- TODO: Update the "app-dish-table" Component
+   to respect the following public interface in order
+   to accept data from its parent and to send event 
+   to its parent :
+   
+   <app-dish-table [dishes]="..."
+   (details)="..." (delete)="..." (edit)="..."/> 
+  -->
+  <div class="actions-btn-block">
+    <a class="new-btn" routerLink="/dishes/add">Add new </a>
+  </div>
+  <app-dish-table />
+</div>

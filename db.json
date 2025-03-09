@@ -1,0 +1,452 @@
+{
+  "dishes": [
+    {
+      "id": 1,
+      "name": "Pizza Margherita",
+      "category": 1,
+      "price": 10,
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Sushi",
+      "category": 2,
+      "price": 15,
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Pâtes Carbonara",
+      "category": 1,
+      "price": 12,
+      "available": false
+    },
+    {
+      "id": 4,
+      "name": "Tacos",
+      "category": 3,
+      "price": 8,
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Ramen",
+      "category": 2,
+      "price": 14,
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Burger",
+      "category": 4,
+      "price": 11,
+      "available": true
+    },
+    {
+      "id": 7,
+      "name": "Falafel",
+      "category": 5,
+      "price": 9,
+      "available": true
+    },
+    {
+      "id": 8,
+      "name": "Paella",
+      "category": 6,
+      "price": 16,
+      "available": false
+    },
+    {
+      "id": 9,
+      "name": "Samosa",
+      "category": 7,
+      "price": 6,
+      "available": true
+    },
+    {
+      "id": 10,
+      "name": "Pho",
+      "category": 8,
+      "price": 13,
+      "available": true
+    },
+    {
+      "id": 11,
+      "name": "Risotto",
+      "category": 1,
+      "price": 14,
+      "available": true
+    },
+    {
+      "id": 12,
+      "name": "Shawarma",
+      "category": 5,
+      "price": 10,
+      "available": true
+    },
+    {
+      "id": 13,
+      "name": "Biryani",
+      "category": 7,
+      "price": 15,
+      "available": true
+    },
+    {
+      "id": 14,
+      "name": "Schnitzel",
+      "category": 9,
+      "price": 17,
+      "available": false
+    },
+    {
+      "id": 15,
+      "name": "Gyoza",
+      "category": 2,
+      "price": 7,
+      "available": true
+    },
+    {
+      "id": 16,
+      "name": "Dim Sum",
+      "category": 10,
+      "price": 12,
+      "available": true
+    },
+    {
+      "id": 17,
+      "name": "Bibimbap",
+      "category": 11,
+      "price": 14,
+      "available": true
+    },
+    {
+      "id": 18,
+      "name": "Moussaka",
+      "category": 12,
+      "price": 13,
+      "available": false
+    },
+    {
+      "id": 19,
+      "name": "Couscous",
+      "category": 13,
+      "price": 15,
+      "available": true
+    },
+    {
+      "id": 20,
+      "name": "Poutine",
+      "category": 14,
+      "price": 9,
+      "available": true
+    },
+    {
+      "id": 21,
+      "name": "Tandoori Chicken",
+      "category": 7,
+      "price": 18,
+      "available": true
+    },
+    {
+      "id": 22,
+      "name": "Tamales",
+      "category": 3,
+      "price": 10,
+      "available": true
+    },
+    {
+      "id": 23,
+      "name": "Empanadas",
+      "category": 6,
+      "price": 8,
+      "available": true
+    },
+    {
+      "id": 24,
+      "name": "Pierogi",
+      "category": 15,
+      "price": 11,
+      "available": true
+    },
+    {
+      "id": 25,
+      "name": "Ceviche",
+      "category": 16,
+      "price": 17,
+      "available": false
+    },
+    {
+      "id": 26,
+      "name": "Borscht",
+      "category": 17,
+      "price": 10,
+      "available": true
+    },
+    {
+      "id": 27,
+      "name": "Jambalaya",
+      "category": 18,
+      "price": 16,
+      "available": true
+    },
+    {
+      "id": 28,
+      "name": "Churrasco",
+      "category": 19,
+      "price": 20,
+      "available": true
+    },
+    {
+      "id": 29,
+      "name": "Kimchi Fried Rice",
+      "category": 11,
+      "price": 12,
+      "available": true
+    },
+    {
+      "id": 30,
+      "name": "Laksa",
+      "category": 20,
+      "price": 14,
+      "available": true
+    },
+    {
+      "id": 31,
+      "name": "Arepa",
+      "category": 21,
+      "price": 9,
+      "available": true
+    },
+    {
+      "id": 32,
+      "name": "Baklava",
+      "category": 22,
+      "price": 7,
+      "available": true
+    },
+    {
+      "id": 33,
+      "name": "Meze",
+      "category": 12,
+      "price": 18,
+      "available": true
+    },
+    {
+      "id": 34,
+      "name": "Fajitas",
+      "category": 3,
+      "price": 15,
+      "available": true
+    },
+    {
+      "id": 35,
+      "name": "Hot Dog",
+      "category": 4,
+      "price": 6,
+      "available": true
+    },
+    {
+      "id": 36,
+      "name": "Kebab",
+      "category": 22,
+      "price": 11,
+      "available": true
+    },
+    {
+      "id": 37,
+      "name": "Tteokbokki",
+      "category": 11,
+      "price": 8,
+      "available": true
+    },
+    {
+      "id": 38,
+      "name": "Cassoulet",
+      "category": 23,
+      "price": 19,
+      "available": false
+    },
+    {
+      "id": 39,
+      "name": "Chow Mein",
+      "category": 10,
+      "price": 13,
+      "available": true
+    },
+    {
+      "id": 40,
+      "name": "Ratatouille",
+      "category": 23,
+      "price": 12,
+      "available": true
+    }
+  ],
+  "categories": [
+    {
+      "name": "Italien",
+      "id": 1
+    },
+    {
+      "name": "Japonais",
+      "id": 2
+    },
+    {
+      "name": "Mexicain",
+      "id": 3
+    },
+    {
+      "name": "Américain",
+      "id": 4
+    },
+    {
+      "name": "Moyen-Orient",
+      "id": 5
+    },
+    {
+      "name": "Espagnol",
+      "id": 6
+    },
+    {
+      "name": "Indien",
+      "id": 7
+    },
+    {
+      "name": "Vietnamien",
+      "id": 8
+    },
+    {
+      "name": "Allemand",
+      "id": 9
+    },
+    {
+      "name": "Chinois",
+      "id": 10
+    },
+    {
+      "name": "Coréen",
+      "id": 11
+    },
+    {
+      "name": "Grec",
+      "id": 12
+    },
+    {
+      "name": "Maghrébin",
+      "id": 13
+    },
+    {
+      "name": "Canadien",
+      "id": 14
+    },
+    {
+      "name": "Polonais",
+      "id": 15
+    },
+    {
+      "name": "Péruvien",
+      "id": 16
+    },
+    {
+      "name": "Russe",
+      "id": 17
+    },
+    {
+      "name": "Cajun",
+      "id": 18
+    },
+    {
+      "name": "Brésilien",
+      "id": 19
+    },
+    {
+      "name": "Malaisien",
+      "id": 20
+    },
+    {
+      "name": "Vénézuélien",
+      "id": 21
+    },
+    {
+      "name": "Turc",
+      "id": 22
+    },
+    {
+      "name": "Français",
+      "id": 23
+    }
+  ],
+  "discounts": [
+    { "id": 1, "discounts": [] },
+    { "id": 2, "discounts": [] },
+    { "id": 3, "discounts": [] },
+    { "id": 4, "discounts": [] },
+    { "id": 5, "discounts": [] },
+    { "id": 6, "discounts": [] },
+    { "id": 7, "discounts": [] },
+    { "id": 8, "discounts": [] },
+    { "id": 9, "discounts": [] },
+    {
+      "id": 10,
+      "discounts": [
+        { "minQuantity": 5, "maxQuantity": 12, "discountPercentage": 5 },
+        { "minQuantity": 13, "maxQuantity": 18, "discountPercentage": 14 },
+        { "minQuantity": 19, "maxQuantity": 26, "discountPercentage": 20 }
+      ]
+    },
+    {
+      "id": 11,
+      "discounts": [
+        { "minQuantity": 5, "maxQuantity": 11, "discountPercentage": 5 },
+        { "minQuantity": 12, "maxQuantity": 21, "discountPercentage": 13 }
+      ]
+    },
+    { "id": 12, "discounts": [] },
+    { "id": 13, "discounts": [] },
+    { "id": 14, "discounts": [] },
+    { "id": 15, "discounts": [] },
+    {
+      "id": 16,
+      "discounts": [
+        { "minQuantity": 5, "maxQuantity": 10, "discountPercentage": 5 },
+        { "minQuantity": 11, "maxQuantity": 18, "discountPercentage": 15 },
+        { "minQuantity": 19, "maxQuantity": 27, "discountPercentage": 20 }
+      ]
+    },
+    { "id": 17, "discounts": [] },
+    { "id": 18, "discounts": [] },
+    { "id": 19, "discounts": [] },
+    { "id": 20, "discounts": [] },
+    { "id": 21, "discounts": [] },
+    { "id": 22, "discounts": [] },
+    { "id": 23, "discounts": [] },
+    { "id": 24, "discounts": [] },
+    { "id": 25, "discounts": [] },
+    { "id": 26, "discounts": [] },
+    {
+      "id": 27,
+      "discounts": [
+        { "minQuantity": 5, "maxQuantity": 13, "discountPercentage": 5 },
+        { "minQuantity": 14, "maxQuantity": 23, "discountPercentage": 15 }
+      ]
+    },
+    { "id": 28, "discounts": [] },
+    { "id": 29, "discounts": [] },
+    { "id": 30, "discounts": [] },
+    { "id": 31, "discounts": [] },
+    { "id": 32, "discounts": [] },
+    { "id": 33, "discounts": [] },
+    {
+      "id": 34,
+      "discounts": [
+        { "minQuantity": 5, "maxQuantity": 12, "discountPercentage": 5 },
+        { "minQuantity": 13, "maxQuantity": 23, "discountPercentage": 11 }
+      ]
+    },
+    { "id": 35, "discounts": [] },
+    { "id": 36, "discounts": [] },
+    { "id": 37, "discounts": [] },
+    { "id": 38, "discounts": [] },
+    { "id": 39, "discounts": [] },
+    { "id": 40, "discounts": [] }
+  ]
+}
