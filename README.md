@@ -1,59 +1,63 @@
-# Ng19Last
+# Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.8.
+version 19.2.1.
 
 ## Development server
+
+**Frontend**
 
 To start a local development server, run:
 
 ```bash
-ng serve
+npm run start
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
+**Backend**
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+To start a local development server, run:
 
 ```bash
-ng generate --help
+npm run start:server
 ```
 
-## Building
+Once the server is running the following endpoints will be available :
 
-To build the project run:
+- http://localhost:3000/dishes
+- http://localhost:3000/categories
+- http://localhost:3000/discounts
 
-```bash
-ng build
-```
+---
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Workshop sur les signaux - Angular v19.2 (Français)
 
-## Running unit tests
+1. **Le Contexte**
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+   - Depuis Angular 16, les **signaux** remplacent progressivement les **observables** pour la réactivité.
+   - Angular 19 stabilise plusieurs API basées sur les signaux.
+   - Jusqu'à Angular 18, les signaux ne permettaient pas d'exécuter des actions **asynchrones** facilement.
+   - De nouvelles API comme **Resource, rxResource, linkedSignal et httpResource** ont été introduites pour combler ces limites.
 
-```bash
-ng test
-```
+2. **L'objectif du Workshop**
 
-## Running end-to-end tests
+   - Comprendre **pourquoi** et **comment** utiliser ces nouvelles API.
+   - Résoudre des **problèmes concrets** avec les signaux.
+   - Implémenter **progressivement** une application Angular en utilisant ces nouvelles API.
 
-For end-to-end (e2e) testing, run:
+3. **Le Projet à Réaliser**
 
-```bash
-ng e2e
-```
+   - Une application de gestion de **plats de restaurant**, permettant :
+     - La **consultation** et **filtration** des plats.
+     - L'**ajout**, la **modification** et la **suppression** d'un plat.
+     - L'affichage des **remises** pour des commandes en grande quantité.
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+4. **Les Consignes et Tâches à Réaliser**
 
-## Additional Resources
+   - Chaque participant implémente des fonctionnalités en suivant des **TODOs** et des **guides** fournis.
+   - L'accent est mis sur l'**utilisation exclusive** des **signaux et nouvelles API Angular**.
+   - Les composants doivent respecter le **principe des "Dumb Components"**, évitant d'injecter des services directement dans eux.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+   [Suivez les consignes](instructions.md)
+
+En résumé, c'est un **atelier pratique** qui vise à enseigner l'**utilisation des signaux dans Angular** à travers un projet réel et structuré.
