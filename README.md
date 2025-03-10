@@ -58,6 +58,6 @@ Once the server is running the following endpoints will be available :
    - L'accent est mis sur l'**utilisation exclusive** des **signaux et nouvelles API Angular**.
    - Les composants doivent respecter le **principe des "Dumb Components"**, évitant d'injecter des services directement dans eux.
 
-   [Suivez les consignes](instructions.md)
+   [Suivez les consignes](instructions/instructions.md)
 
 En résumé, c'est un **atelier pratique** qui vise à enseigner l'**utilisation des signaux dans Angular** à travers un projet réel et structuré.

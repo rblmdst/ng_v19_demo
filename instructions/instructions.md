@@ -38,7 +38,9 @@ L'idée est de **réaliser toutes les implémentations en utilisant uniquement l
 
 ## **À faire :**
 
-### **Liste des plats** (`/dishes/edit/<ID_Dish>`)
+### **Liste des plats** (`/dishes`)
+
+<img width="500" src="/instructions/screenshots/list-of-dishes.png">
 
 - Lorsqu'on arrive sur la page **pour la première fois**, récupérer la **liste complète des plats** et l'afficher dans le tableau disponible en utilisant le **service adéquat**.
 - Permettre à l'utilisateur de **filtrer** la liste en **choisissant une catégorie** ou en sélectionnant si **seuls les plats disponibles** doivent être affichés.
@@ -51,7 +53,9 @@ L'idée est de **réaliser toutes les implémentations en utilisant uniquement l
 
 ---
 
-### **Ajout d'un nouveau plat** (`/dishes/edit/add`)
+### **Ajout d'un nouveau plat** (`/dishes/add`)
+
+<img width="500" src="/instructions/screenshots/add-new-dish.png">
 
 - Après avoir renseigné les informations d'un plat, lorsque l'utilisateur valide le formulaire, **ajouter le plat** via le service adéquat.
 - Une fois l'ajout réussi, rediriger l'utilisateur vers **la liste des plats**.
@@ -60,6 +64,8 @@ L'idée est de **réaliser toutes les implémentations en utilisant uniquement l
 
 ### **Mise à jour d'un plat existant** (`/dishes/edit/<ID_Dish>`)
 
+<img width="500" src="/instructions/screenshots/update-existing-dish.png">
+
 - Lorsqu'on accède à la page d'édition d'un plat, utiliser l'**ID du plat** présent dans l'URL pour **récupérer ses informations** via l'API appropriée.
 - Pré-remplir le formulaire de mise à jour avec les informations récupérées.
 - Lorsque l'utilisateur valide la mise à jour, **envoyer les nouvelles données** via le service adéquat, puis rediriger l'utilisateur vers **la liste des plats**.
@@ -67,6 +73,8 @@ L'idée est de **réaliser toutes les implémentations en utilisant uniquement l
 ---
 
 ### **Vérification des remises sur les plats** (`/dishes/discount`)
+
+<img width="500" src="/instructions/screenshots/discounts-check.png">
 
 - Lorsqu'un utilisateur arrive **pour la première fois** sur la page, les valeurs suivantes doivent être définies à **zéro** :
   - **quantity = 0**,
