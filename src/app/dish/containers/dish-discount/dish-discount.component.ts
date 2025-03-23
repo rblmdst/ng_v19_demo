@@ -45,4 +45,7 @@ export class DishDiscountComponent {
   // TODO: When the selected dish changed :
   // - reset values that need to be reset (total, quantity) :)
   // - fetch the new selected dish discount infos form API (DiscountApiService)
+
+  decrementQuantity() {}
+  incrementQuantity() {}
 }

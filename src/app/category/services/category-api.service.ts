@@ -2,7 +2,7 @@ import { inject, Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Category } from '../models/category.model';
 
-const API_BASE_URL = 'http://localhost:3000/Categories';
+const API_BASE_URL = 'http://localhost:3000/categories';
 
 @Injectable({
   providedIn: 'root',

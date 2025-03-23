@@ -3,6 +3,14 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Dish } from '../../models/dish.model';
 import { Category } from '../../../category/models/category.model';
 
+export type EditDishData = {
+  id: number | null;
+  name: string;
+  category: number;
+  price: number;
+  available: boolean;
+};
+
 @Component({
   selector: 'app-dish-form',
   imports: [ReactiveFormsModule],
@@ -14,7 +22,7 @@ export class DishFormComponent implements OnChanges {
   addDish!: Dish;
 
   // TODO: send dish to update data to parent using "editDish"
-  editDish!: Dish;
+  editDish!: EditDishData;
 
   // TODO: pass the dish to the component
   // form its parent
@@ -28,10 +36,10 @@ export class DishFormComponent implements OnChanges {
   ];
 
   private fb = inject(FormBuilder);
-  form = this.fb.group({
-    id: null,
-    name: [null, [Validators.required, Validators.maxLength(30)]],
-    category: [null, Validators.required],
+  form = this.fb.nonNullable.group({
+    id: this.fb.control<number | null>(null),
+    name: ['', [Validators.required, Validators.maxLength(30)]],
+    category: [-1, Validators.required],
     price: [0, Validators.required],
     available: [false, Validators.required],
   });
@@ -43,7 +51,7 @@ export class DishFormComponent implements OnChanges {
   }
   onSubmit() {
     const { id, name, category, price, available } = this.form.value;
-    const dish = { id, name, category, price, available };
+    const dish = { id, name, category, price, available } as EditDishData;
     if (this.isEdit) {
       // TODO: send update dish data to parent
       // in order to create update existing dish

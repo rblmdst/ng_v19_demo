@@ -19,8 +19,8 @@
       <label class="ctrl-label">Quantity : </label>
       <div class="counter-action-btns-block">
         <span class="qty">{{ quantity }}</span>
-        <button>-</button>
-        <button>+</button>
+        <button (click)="decrementQuantity()">-</button>
+        <button (click)="incrementQuantity()">+</button>
       </div>
     </div>
     <div class="discount-block">

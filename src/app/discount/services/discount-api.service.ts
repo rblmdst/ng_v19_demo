@@ -1,6 +1,6 @@
 import { inject, Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
-import { Discount } from '../models/discout.model';
+import { Discount } from '../models/discount.model';
 
 const API_BASE_URL = 'http://localhost:3000/discounts';
 
