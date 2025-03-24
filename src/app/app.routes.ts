@@ -3,6 +3,7 @@ import { DishListComponent } from './dish/containers/dish-list/dish-list.compone
 import { DishDiscountComponent } from './dish/containers/dish-discount/dish-discount.component';
 import { DishAddComponent } from './dish/containers/dish-add/dish-add.component';
 import { DishEditComponent } from './dish/containers/dish-edit/dish-edit.component';
+import { PlaygroundComponent } from './playground/playground.component';
 
 export const routes: Routes = [
   { path: '', pathMatch: 'full', redirectTo: 'dishes' },
@@ -22,5 +23,10 @@ export const routes: Routes = [
         title: 'Discounts check',
       },
     ],
+  },
+  {
+    path: 'playground',
+    component: PlaygroundComponent,
+    title: 'Playground',
   },
 ];
