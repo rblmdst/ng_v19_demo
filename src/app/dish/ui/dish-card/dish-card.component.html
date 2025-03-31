@@ -1,16 +1,19 @@
 <!-- Details -->
-@let theDish= dish();
 <div class="details">
   <div class="details-row">
     <div class="label">Name :</div>
-    <div class="value">{{ theDish.name }}</div>
+    <div class="value">{{ dish.name }}</div>
   </div>
   <div class="details-row">
     <div class="label">Category :</div>
-    <div class="value">{{ theDish.category }}</div>
+    <div class="value">{{ dish.category.name }}</div>
   </div>
   <div class="details-row">
     <div class="label">Price :</div>
-    <div class="value">{{ theDish.price }}</div>
+    <div class="value">{{ dish.price }}</div>
+  </div>
+  <div class="action-btns">
+    <a data-testId="edit-btn" [routerLink]="['/dishes/edit/', dish.id]">Edit</a>
+    <button data-testId="delete-btn" (click)="onDelete(dish)">Delete</button>
   </div>
 </div>
