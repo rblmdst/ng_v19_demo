@@ -1,48 +1,45 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { Dish } from '../../models/dish.model';
 import { DishCardComponent } from '../../ui/dish-card/dish-card.component';
+import { DishApiService } from '../../services/dish-api.service';
+import { AsyncPipe } from '@angular/common';
+import { startWith, switchMap, takeUntil } from 'rxjs';
+import { FormControl, ReactiveFormsModule } from '@angular/forms';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
   selector: 'app-dish-list',
-  imports: [DishCardComponent],
+  imports: [DishCardComponent, AsyncPipe, ReactiveFormsModule],
   templateUrl: './dish-list.component.html',
   styleUrl: './dish-list.component.scss',
 })
 export class DishListComponent {
   title = 'List of dishes';
 
-  dishes: Dish[] = [
-    {
-      id: 37,
-      name: 'Tteokbokki',
-      category: 'Coréen',
-      price: 8,
-      available: true,
-    },
-    {
-      id: 38,
-      name: 'Cassoulet',
-      category: 'Français',
-      price: 19,
-      available: false,
-    },
-    {
-      id: 6,
-      name: 'Burger',
-      category: 'Américain',
-      price: 11,
-      available: true,
-    },
-    {
-      id: 7,
-      name: 'Falafel',
-      category: 'Moyen-Orient',
-      price: 9,
-      available: true,
-    },
-  ];
+  dishApiService = inject(DishApiService);
+
+  searchInput = new FormControl();
+
+  searchValue = null;
+
+  //dishes$ = this.dishApiService.getDishes(this.searchValue);
+
+  dishes$ = this.searchInput.valueChanges.pipe(
+    takeUntilDestroyed(),
+    startWith(null),
+    switchMap((searchValue) => this.dishApiService.getDishes(searchValue))
+  );
+  constructor() {
+    /* this.searchInput.valueChanges
+      .pipe(takeUntilDestroyed())
+      .subscribe((value) => {
+        this.searchValue = value;
+      }); */
+  }
 
   onDeleteDish(dishId: number) {
-    // console.log(dishId);
+    /* this.dishes$ = this.dishApiService
+      .deleteDish(dishId)
+      .pipe(switchMap(() => this.dishApiService.getDishes(this.searchValue))); */
   }
 }

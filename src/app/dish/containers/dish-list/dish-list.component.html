@@ -1,4 +1,10 @@
+@let dishes = (dishes$ | async) || [];
 <h1 class="page-title">{{ title }}</h1>
+
+<div class="search-form-container">
+  <label for="search-input">Search</label>
+  <input [formControl]="searchInput" id="search-input" type="text" />
+</div>
 
 <div class="content-wrapper">
   <div class="total">Total : {{ dishes.length }}</div>
