@@ -11,15 +11,11 @@ const API_BASE_URL = 'http://localhost:3000/dishes';
 export class DishApiService {
   private http = inject(HttpClient);
 
-  // localhost:3000/dishes?available=false&category=1
-  getDishes(filter: { available: boolean | null; category: number | null }) {
-    const { available, category } = filter;
+  // http://localhost:3000/dishes?name_like=piz
+  getDishes(searchValue: string | null) {
     let params = new HttpParams();
-    if (available !== null) {
-      params = params.append('available', available);
-    }
-    if (category !== null) {
-      params = params.append('category', category);
+    if (searchValue) {
+      params = params.append('name_like', searchValue);
     }
     return this.http.get<Dish[]>(API_BASE_URL, { params });
   }
