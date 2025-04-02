@@ -15,5 +15,6 @@
   <div class="action-btns">
     <a data-testId="edit-btn" [routerLink]="['/dishes/edit/', dish.id]">Edit</a>
     <button data-testId="delete-btn" (click)="onDelete(dish)">Delete</button>
+    <app-favorite [liked]="liked" (likedChange)="setLike($event)" />
   </div>
 </div>
