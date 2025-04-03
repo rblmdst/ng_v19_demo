@@ -1,4 +1,8 @@
 <h1 class="page-title">Update dish</h1>
 <div class="content-wrapper">
-  <app-dish-form [dish]="dish" [categories]="categories" />
+  <app-dish-form
+    (editDish)="onEditDish($event)"
+    [dish]="dish"
+    [categories]="categories"
+  />
 </div>
