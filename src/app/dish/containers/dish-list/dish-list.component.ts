@@ -15,34 +15,28 @@ export class DishListComponent {
     {
       id: 37,
       name: 'Tteokbokki',
-      category: { id: 11, name: 'Coréen' },
+      category: 'Coréen',
       price: 8,
       available: true,
     },
     {
       id: 38,
       name: 'Cassoulet',
-      category: { id: 23, name: 'Français' },
+      category: 'Français',
       price: 19,
       available: false,
     },
     {
       id: 6,
       name: 'Burger',
-      category: {
-        id: 4,
-        name: 'Américain',
-      },
+      category: 'Américain',
       price: 11,
       available: true,
     },
     {
       id: 7,
       name: 'Falafel',
-      category: {
-        id: 5,
-        name: 'Moyen-Orient',
-      },
+      category: 'Moyen-Orient',
       price: 9,
       available: true,
     },

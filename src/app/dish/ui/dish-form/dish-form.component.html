@@ -23,8 +23,8 @@
   <div class="form-row select-block">
     <label class="ctrl-label select-label" for="category">Category :</label>
     <select formControlName="category" id="category">
-      @for (category of categories; track category.id) {
-      <option [value]="category.id">{{ category.name }}</option>
+      @for (category of categories(); track category) {
+      <option [value]="category">{{ category }}</option>
       }
     </select>
   </div>

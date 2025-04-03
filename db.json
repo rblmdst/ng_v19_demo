@@ -3,408 +3,282 @@
     {
       "id": 1,
       "name": "Pizza Margherita",
-      "category": { "name": "Italien", "id": 1 },
       "price": 10,
-      "available": true
+      "available": true,
+      "category": "Italien"
     },
     {
       "id": 2,
       "name": "Sushi",
-      "category": { "name": "Japonais", "id": 2 },
       "price": 15,
-      "available": true
+      "available": true,
+      "category": "Japonais"
     },
     {
       "id": 3,
       "name": "Pâtes Carbonara",
-      "category": { "name": "Italien", "id": 1 },
       "price": 12,
-      "available": false
+      "available": false,
+      "category": "Italien"
     },
     {
       "id": 4,
       "name": "Tacos",
-      "category": { "name": "Mexicain", "id": 3 },
       "price": 8,
-      "available": true
+      "available": true,
+      "category": "Mexicain"
     },
     {
       "id": 5,
       "name": "Ramen",
-      "category": { "name": "Japonais", "id": 2 },
       "price": 14,
-      "available": true
+      "available": true,
+      "category": "Japonais"
     },
     {
       "id": 6,
       "name": "Burger",
-      "category": { "name": "Américain", "id": 4 },
       "price": 11,
-      "available": true
+      "available": true,
+      "category": "Américain"
     },
     {
       "id": 7,
       "name": "Falafel",
-      "category": { "name": "Moyen-Orient", "id": 5 },
       "price": 9,
-      "available": true
+      "available": true,
+      "category": "Moyen-Orient"
     },
     {
       "id": 8,
       "name": "Paella",
-      "category": { "name": "Espagnol", "id": 6 },
       "price": 16,
-      "available": false
+      "available": false,
+      "category": "Espagnol"
     },
     {
       "id": 9,
       "name": "Samosa",
-      "category": { "name": "Indien", "id": 7 },
       "price": 6,
-      "available": true
+      "available": true,
+      "category": "Indien"
     },
     {
       "id": 10,
       "name": "Pho",
-      "category": { "name": "Vietnamien", "id": 8 },
       "price": 13,
-      "available": true
+      "available": true,
+      "category": "Vietnamien"
     },
     {
       "id": 11,
       "name": "Risotto",
-      "category": { "name": "Italien", "id": 1 },
       "price": 14,
-      "available": true
+      "available": true,
+      "category": "Italien"
     },
     {
       "id": 12,
       "name": "Shawarma",
-      "category": { "name": "Moyen-Orient", "id": 5 },
       "price": 10,
-      "available": true
+      "available": true,
+      "category": "Moyen-Orient"
     },
     {
       "id": 13,
       "name": "Biryani",
-      "category": { "name": "Indien", "id": 7 },
       "price": 15,
-      "available": true
+      "available": true,
+      "category": "Indien"
     },
     {
       "id": 14,
       "name": "Schnitzel",
-      "category": { "name": "Allemand", "id": 9 },
       "price": 17,
-      "available": false
+      "available": false,
+      "category": "Allemand"
     },
     {
       "id": 15,
       "name": "Gyoza",
-      "category": { "name": "Japonais", "id": 2 },
       "price": 7,
-      "available": true
+      "available": true,
+      "category": "Japonais"
     },
     {
       "id": 16,
       "name": "Dim Sum",
-      "category": { "name": "Chinois", "id": 10 },
       "price": 12,
-      "available": true
+      "available": true,
+      "category": "Chinois"
     },
     {
       "id": 17,
       "name": "Bibimbap",
-      "category": { "name": "Coréen", "id": 11 },
       "price": 14,
-      "available": true
+      "available": true,
+      "category": "Coréen"
     },
     {
       "id": 18,
       "name": "Moussaka",
-      "category": { "name": "Grec", "id": 12 },
       "price": 13,
-      "available": false
+      "available": false,
+      "category": "Grec"
     },
     {
       "id": 19,
       "name": "Couscous",
-      "category": { "name": "Maghrébin", "id": 13 },
       "price": 15,
-      "available": true
+      "available": true,
+      "category": "Maghrébin"
     },
     {
       "id": 20,
       "name": "Poutine",
-      "category": { "name": "Canadien", "id": 14 },
       "price": 9,
-      "available": true
+      "available": true,
+      "category": "Canadien"
     },
     {
       "id": 21,
       "name": "Tandoori Chicken",
-      "category": { "name": "Indien", "id": 7 },
       "price": 18,
-      "available": true
+      "available": true,
+      "category": "Indien"
     },
     {
       "id": 22,
       "name": "Tamales",
-      "category": { "name": "Mexicain", "id": 3 },
       "price": 10,
-      "available": true
+      "available": true,
+      "category": "Mexicain"
     },
     {
       "id": 23,
       "name": "Empanadas",
-      "category": { "name": "Espagnol", "id": 6 },
       "price": 8,
-      "available": true
+      "available": true,
+      "category": "Espagnol"
     },
     {
       "id": 24,
       "name": "Pierogi",
-      "category": { "name": "Polonais", "id": 15 },
       "price": 11,
-      "available": true
+      "available": true,
+      "category": "Polonais"
     },
     {
       "id": 25,
       "name": "Ceviche",
-      "category": { "name": "Péruvien", "id": 16 },
       "price": 17,
-      "available": false
+      "available": false,
+      "category": "Péruvien"
     },
     {
       "id": 26,
       "name": "Borscht",
-      "category": { "name": "Russe", "id": 17 },
       "price": 10,
-      "available": true
+      "available": true,
+      "category": "Russe"
     },
     {
       "id": 27,
       "name": "Jambalaya",
-      "category": { "name": "Cajun", "id": 18 },
       "price": 16,
-      "available": true
+      "available": true,
+      "category": "Cajun"
     },
     {
       "id": 28,
       "name": "Churrasco",
-      "category": { "name": "Brésilien", "id": 19 },
       "price": 20,
-      "available": true
+      "available": true,
+      "category": "Brésilien"
     },
     {
       "id": 29,
       "name": "Kimchi Fried Rice",
-      "category": { "name": "Coréen", "id": 11 },
       "price": 12,
-      "available": true
+      "available": true,
+      "category": "Coréen"
     },
     {
       "id": 30,
       "name": "Laksa",
-      "category": { "name": "Malaisien", "id": 20 },
       "price": 14,
-      "available": true
-    },
-    [
-      {
-        "id": 31,
-        "name": "Arepa",
-        "category": {
-          "name": "Vénézuélien",
-          "id": 21
-        },
-        "price": 9,
-        "available": true
-      },
-      {
-        "id": 32,
-        "name": "Baklava",
-        "category": {
-          "name": "Turc",
-          "id": 22
-        },
-        "price": 7,
-        "available": true
-      },
-      {
-        "id": 33,
-        "name": "Meze",
-        "category": {
-          "name": "Grec",
-          "id": 12
-        },
-        "price": 18,
-        "available": true
-      },
-      {
-        "id": 34,
-        "name": "Fajitas",
-        "category": {
-          "name": "Mexicain",
-          "id": 3
-        },
-        "price": 15,
-        "available": true
-      },
-      {
-        "id": 35,
-        "name": "Hot Dog",
-        "category": {
-          "name": "Américain",
-          "id": 4
-        },
-        "price": 6,
-        "available": true
-      },
-      {
-        "id": 36,
-        "name": "Kebab",
-        "category": {
-          "name": "Turc",
-          "id": 22
-        },
-        "price": 11,
-        "available": true
-      },
-      {
-        "id": 37,
-        "name": "Tteokbokki",
-        "category": {
-          "name": "Coréen",
-          "id": 11
-        },
-        "price": 8,
-        "available": true
-      },
-      {
-        "id": 38,
-        "name": "Cassoulet",
-        "category": {
-          "name": "Français",
-          "id": 23
-        },
-        "price": 19,
-        "available": false
-      },
-      {
-        "id": 39,
-        "name": "Chow Mein",
-        "category": {
-          "name": "Chinois",
-          "id": 10
-        },
-        "price": 13,
-        "available": true
-      },
-      {
-        "id": 40,
-        "name": "Ratatouille",
-        "category": {
-          "name": "Français",
-          "id": 23
-        },
-        "price": 12,
-        "available": true
-      }
-    ]
-  ],
-  "categories": [
-    {
-      "name": "Italien",
-      "id": 1
+      "available": true,
+      "category": "Malaisien"
     },
     {
-      "name": "Japonais",
-      "id": 2
+      "id": 31,
+      "name": "Arepa",
+      "price": 9,
+      "available": true,
+      "category": "Vénézuélien"
     },
     {
-      "name": "Mexicain",
-      "id": 3
+      "id": 32,
+      "name": "Baklava",
+      "price": 7,
+      "available": true,
+      "category": "Turc"
     },
     {
-      "name": "Américain",
-      "id": 4
+      "id": 33,
+      "name": "Meze",
+      "price": 18,
+      "available": true,
+      "category": "Grec"
     },
     {
-      "name": "Moyen-Orient",
-      "id": 5
+      "id": 34,
+      "name": "Fajitas",
+      "price": 15,
+      "available": true,
+      "category": "Mexicain"
     },
     {
-      "name": "Espagnol",
-      "id": 6
+      "id": 35,
+      "name": "Hot Dog",
+      "price": 6,
+      "available": true,
+      "category": "Américain"
     },
     {
-      "name": "Indien",
-      "id": 7
+      "id": 36,
+      "name": "Kebab",
+      "price": 11,
+      "available": true,
+      "category": "Turc"
     },
     {
-      "name": "Vietnamien",
-      "id": 8
+      "id": 37,
+      "name": "Tteokbokki",
+      "price": 8,
+      "available": true,
+      "category": "Coréen"
     },
     {
-      "name": "Allemand",
-      "id": 9
+      "id": 38,
+      "name": "Cassoulet",
+      "price": 19,
+      "available": false,
+      "category": "Français"
     },
     {
-      "name": "Chinois",
-      "id": 10
+      "id": 39,
+      "name": "Chow Mein",
+      "price": 13,
+      "available": true,
+      "category": "Chinois"
     },
     {
-      "name": "Coréen",
-      "id": 11
-    },
-    {
-      "name": "Grec",
-      "id": 12
-    },
-    {
-      "name": "Maghrébin",
-      "id": 13
-    },
-    {
-      "name": "Canadien",
-      "id": 14
-    },
-    {
-      "name": "Polonais",
-      "id": 15
-    },
-    {
-      "name": "Péruvien",
-      "id": 16
-    },
-    {
-      "name": "Russe",
-      "id": 17
-    },
-    {
-      "name": "Cajun",
-      "id": 18
-    },
-    {
-      "name": "Brésilien",
-      "id": 19
-    },
-    {
-      "name": "Malaisien",
-      "id": 20
-    },
-    {
-      "name": "Vénézuélien",
-      "id": 21
-    },
-    {
-      "name": "Turc",
-      "id": 22
-    },
-    {
-      "name": "Français",
-      "id": 23
+      "id": 40,
+      "name": "Ratatouille",
+      "price": 12,
+      "available": true,
+      "category": "Français"
     }
   ],
   "discounts": [

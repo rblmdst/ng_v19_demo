@@ -13,14 +13,14 @@ export class DishDiscountComponent {
     {
       id: 29,
       name: 'Kimchi Fried Rice',
-      category: 11,
+      category: 'Coréen',
       price: 12,
       available: true,
     },
     {
       id: 40,
       name: 'Ratatouille',
-      category: 23,
+      category: 'Turc',
       price: 12,
       available: true,
     },

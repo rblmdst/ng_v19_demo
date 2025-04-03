@@ -1,7 +1,7 @@
 export type DishDto = {
   id: number;
   name: string;
-  category: number;
+  category: string;
   price: number;
   available: boolean;
 };
