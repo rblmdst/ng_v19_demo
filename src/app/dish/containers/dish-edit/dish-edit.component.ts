@@ -13,8 +13,14 @@ import { Router } from '@angular/router';
 })
 export class DishEditComponent {
   categories = CATEGORIES;
+  errorMsg = 'Failed to load the data';
+  isLoading = true;
+
+  // TODO: Get from route
+  dishId = null;
   // TODO: fetch from API using id present in route path
   dish = null;
+
   dishApiService = inject(DishApiService);
   router = inject(Router);
 
