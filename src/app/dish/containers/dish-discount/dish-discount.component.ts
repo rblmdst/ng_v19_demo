@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, linkedSignal, signal } from '@angular/core';
 import { DishDto } from '../../models/dtos/dish.model';
 import { FormsModule } from '@angular/forms';
 
@@ -51,4 +51,27 @@ export class DishDiscountComponent {
 
   decrementQuantity() {}
   incrementQuantity() {}
+  //
+  items = signal<string[]>(['Debian', 'Ubuntu', 'Red Hat', 'Windows', 'MacOs']);
+
+  selectedItem = linkedSignal<string[], string | null>({
+    source: () => this.items(),
+    computation: (source, previous) => {
+      if (previous && previous.value) {
+        const previousValue = previous.value;
+        if (source.includes(previousValue)) {
+          return previousValue;
+        }
+      }
+      return source[0] || null;
+    },
+  });
+
+  selectItem(item: string) {
+    this.selectedItem.set(item);
+  }
+
+  deleteItem(itemToDelete: string) {
+    this.items.update((items) => items.filter((item) => item !== itemToDelete));
+  }
 }

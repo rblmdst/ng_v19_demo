@@ -36,3 +36,31 @@
   padding: 5px 10px;
   font-size: 2em;
 }
+
+.delete-block {
+  margin-left: 5em;
+  padding-left: 5em;
+  border-left: 4px dotted;
+  label {
+    color: red;
+  }
+  p {
+    margin-bottom: 10px;
+  }
+  button {
+    font-size: 2.4em;
+    padding: 1em;
+    font-size: 2.4em;
+    padding: 0.25em;
+    border-radius: 5px;
+  }
+}
+.selected-os {
+  font-size: 3em;
+  color: #ff9800;
+  display: inline-block;
+  margin-left: 1.2em;
+}
+.os-blcok {
+  margin: 3em;
+}
