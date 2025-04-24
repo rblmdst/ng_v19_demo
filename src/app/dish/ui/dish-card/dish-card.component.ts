@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, output, input } from '@angular/core';
 import { Dish } from '../../models/dish.model';
 import { RouterLink } from '@angular/router';
 import { FavoriteComponent } from '../favorite/favorite.component';
@@ -10,8 +10,8 @@ import { FavoriteComponent } from '../favorite/favorite.component';
   styleUrl: './dish-card.component.scss',
 })
 export class DishCardComponent {
-  @Input({ required: true }) dish!: Dish;
-  @Output() delete = new EventEmitter<number>();
+  readonly dish = input.required<Dish>();
+  readonly delete = output<number>();
 
   liked = false;
 
@@ -23,9 +23,5 @@ export class DishCardComponent {
     if (userConfirmedDelete) {
       this.delete.emit(dish.id);
     }
-  }
-
-  setLike(liked: boolean) {
-    this.liked = liked;
   }
 }
