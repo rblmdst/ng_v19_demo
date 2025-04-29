@@ -10,7 +10,7 @@
   <div class="total">Total : {{ dishes.length }}</div>
   <div class="dish-list">
     @for (dish of dishes; track dish.id) {
-    <app-dish-card (delete)="onDeleteDish($event)" [dish]="dish" />
+      <app-dish-card (delete)="onDeleteDish($event)" [dish]="dish" />
     }
   </div>
 </div>

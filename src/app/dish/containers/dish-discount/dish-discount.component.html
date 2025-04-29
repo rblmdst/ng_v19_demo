@@ -6,7 +6,7 @@
         <label class="ctrl-label select-label" for="dish-ctrl">Dish: </label>
         <select [(ngModel)]="selectedDishId" id="dish-ctrl" name="dish">
           @for (dish of dishes(); track dish.id) {
-          <option [value]="dish.id">{{ dish.name }}</option>
+            <option [value]="dish.id">{{ dish.name }}</option>
           }
         </select>
       </div>
