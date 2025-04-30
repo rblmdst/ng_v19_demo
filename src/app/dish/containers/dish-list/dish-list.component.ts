@@ -20,26 +20,10 @@ export class DishListComponent {
 
   searchInput = new FormControl();
 
-  searchValue = null;
-
-  //dishes$ = this.dishApiService.getDishes(this.searchValue);
-
   dishes$ = this.searchInput.valueChanges.pipe(
     takeUntilDestroyed(),
     startWith(null),
-    switchMap((searchValue) => this.dishApiService.getDishes(searchValue))
+    switchMap((searchValue) => this.dishApiService.getDishes(searchValue)),
   );
-  constructor() {
-    /* this.searchInput.valueChanges
-      .pipe(takeUntilDestroyed())
-      .subscribe((value) => {
-        this.searchValue = value;
-      }); */
-  }
-
-  onDeleteDish(dishId: number) {
-    /* this.dishes$ = this.dishApiService
-      .deleteDish(dishId)
-      .pipe(switchMap(() => this.dishApiService.getDishes(this.searchValue))); */
-  }
+  onDeleteDish(dishId: number) {}
 }

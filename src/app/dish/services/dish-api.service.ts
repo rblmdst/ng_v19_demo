@@ -3,7 +3,7 @@ import { Dish } from '../models/dish.model';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { DishDto } from '../models/dtos/dish.model';
 
-const API_BASE_URL = 'http://localhost:3000/dishes';
+export const API_BASE_URL = 'http://localhost:3000/dishes';
 
 @Injectable({
   providedIn: 'root',
