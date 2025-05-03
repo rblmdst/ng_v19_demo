@@ -1,11 +1,10 @@
 import { Component, computed, inject, input } from '@angular/core';
 import { DishFormComponent } from '../../ui/dish-form/dish-form.component';
 import { CATEGORIES } from '../../../const';
-import { DishApiService } from '../../services/dish-api.service';
+import { API_BASE_URL, DishApiService } from '../../services/dish-api.service';
 import { Dish } from '../../models/dish.model';
 import { Router } from '@angular/router';
-import { rxResource } from '@angular/core/rxjs-interop';
-import { HttpErrorResponse } from '@angular/common/http';
+import { HttpErrorResponse, httpResource } from '@angular/common/http';
 
 @Component({
   selector: 'app-dish-edit',
@@ -21,10 +20,8 @@ export class DishEditComponent {
   dishApiService = inject(DishApiService);
   router = inject(Router);
 
-  dishRx = rxResource<Dish | null, string>({
+  dishRx = httpResource<Dish | null>(() => `${API_BASE_URL}/${this.dishId()}`, {
     defaultValue: null,
-    request: () => this.dishId(),
-    loader: ({ request: dishId }) => this.dishApiService.getDish(+dishId),
   });
 
   isLoading = computed(() => this.dishRx.isLoading());

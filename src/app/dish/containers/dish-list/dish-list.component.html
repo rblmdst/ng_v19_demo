@@ -1,4 +1,4 @@
-@let dishes = (dishes$ | async) || [];
+<!-- @let dishes = (dishes$ | async) || []; -->
 <h1 class="page-title">{{ title }}</h1>
 
 <div class="search-form-container">
@@ -6,16 +6,20 @@
   <input [formControl]="searchInput" id="search-input" type="text" />
 </div>
 
-<div class="content-wrapper">
-  <div class="total">Total : {{ dishes.length }}</div>
-  <div class="dish-list">
-    @for (dish of dishes; track dish.id) {
-      <app-dish-card (delete)="onDeleteDish($event)" [dish]="dish" />
-    }
+@if (isLoading()) {
+  <div class="loading-block">⏳ Loading...</div>
+} @else {
+  <div class="content-wrapper">
+    <div class="total">Total : {{ dishes().length }}</div>
+    <div class="dish-list">
+      @for (dish of dishes(); track dish.id) {
+        <app-dish-card (delete)="onDeleteDish($event)" [dish]="dish" />
+      }
+    </div>
   </div>
-</div>
+}
 
 <!-- 
 <div class="error-block">{{ errorMessage }}</div>
-<div class="loading-block">⏳ Loading...</div>
+
 -->
