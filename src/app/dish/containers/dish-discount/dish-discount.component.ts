@@ -1,15 +1,17 @@
 import { Component, signal } from '@angular/core';
 import { DishDto } from '../../models/dtos/dish.model';
 import { FormsModule } from '@angular/forms';
+import { CurrencyPipe } from '@angular/common';
 
 @Component({
   selector: 'app-dish-discount',
-  imports: [FormsModule],
+  imports: [FormsModule, CurrencyPipe],
   templateUrl: './dish-discount.component.html',
   styleUrl: './dish-discount.component.scss',
 })
 export class DishDiscountComponent {
-  // TODO: Fetch this list from API (DishApiService)
+  currentCurrency = 'EUR';
+  // TODO: Fetch this list from API
   dishes = signal<DishDto[]>([
     {
       id: 29,

@@ -3,7 +3,7 @@ import { Dish } from '../models/dish.model';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { DishDto } from '../models/dtos/dish.model';
 
-export const API_BASE_URL = 'http://localhost:3000/dishes';
+export const DISH_API_BASE_URL = 'http://localhost:3000/dishes';
 
 @Injectable({
   providedIn: 'root',
@@ -17,18 +17,18 @@ export class DishApiService {
     if (searchValue) {
       params = params.append('name_like', searchValue);
     }
-    return this.http.get<Dish[]>(API_BASE_URL, { params });
+    return this.http.get<Dish[]>(DISH_API_BASE_URL, { params });
   }
 
   getDish(dishId: number) {
-    return this.http.get<Dish>(`${API_BASE_URL}/${dishId}`);
+    return this.http.get<Dish>(`${DISH_API_BASE_URL}/${dishId}`);
   }
 
   deleteDish(dishId: number) {
-    return this.http.delete<void>(`${API_BASE_URL}/${dishId}`);
+    return this.http.delete<void>(`${DISH_API_BASE_URL}/${dishId}`);
   }
 
   updateDish(dishId: number, data: DishDto) {
-    return this.http.put<Dish>(`${API_BASE_URL}/${dishId}`, data);
+    return this.http.put<Dish>(`${DISH_API_BASE_URL}/${dishId}`, data);
   }
 }

@@ -13,7 +13,7 @@
     </div>
     <div class="unit-price-block">
       <label class="ctrl-label" for="category-ctrl">Unit price : </label>
-      <div class="unit-price">{{ selectedDishUnitPrice() }} €</div>
+      <div class="unit-price">{{ selectedDishUnitPrice() | currency: currentCurrency }} €</div>
     </div>
     <div class="qty-block">
       <label class="ctrl-label">Quantity : </label>
@@ -25,11 +25,11 @@
     </div>
     <div class="discount-block">
       <label class="ctrl-label select-label">Discount : </label>
-      <div class="discount">{{ selectedDishDiscount() }} €</div>
+      <div class="discount">{{ selectedDishDiscount() | currency: currentCurrency }}</div>
     </div>
     <div class="total-block ctrl-block">
       <label class="ctrl-label select-label">Total : </label>
-      <div class="total-price">{{ total() }} €</div>
+      <div class="total-price">{{ total() | currency: currentCurrency }}</div>
     </div>
   </div>
 </div>

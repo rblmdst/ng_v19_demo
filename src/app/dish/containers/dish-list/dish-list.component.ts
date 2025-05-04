@@ -1,7 +1,7 @@
 import { Component, computed, inject } from '@angular/core';
 import { Dish } from '../../models/dish.model';
 import { DishCardComponent } from '../../ui/dish-card/dish-card.component';
-import { API_BASE_URL, DishApiService } from '../../services/dish-api.service';
+import { DISH_API_BASE_URL, DishApiService } from '../../services/dish-api.service';
 import { startWith } from 'rxjs';
 import { FormControl, ReactiveFormsModule } from '@angular/forms';
 import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
@@ -31,7 +31,7 @@ export class DishListComponent {
       }
       return {
         method: 'GET',
-        url: API_BASE_URL,
+        url: DISH_API_BASE_URL,
         params,
       };
     },
