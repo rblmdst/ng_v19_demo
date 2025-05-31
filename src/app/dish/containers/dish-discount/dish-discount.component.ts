@@ -1,7 +1,11 @@
-import { Component, signal } from '@angular/core';
-import { DishDto } from '../../models/dtos/dish.model';
+import { Component, computed, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { CurrencyPipe } from '@angular/common';
+import { httpResource } from '@angular/common/http';
+import { DISH_API_BASE_URL } from '../../services/dish-api.service';
+import { DISCOUNT_API_BASE_URL } from '../../../discount/services/discount-api.service';
+import { Discount } from '../../../discount/models/discount.model';
+import { Dish } from '../../models/dish.model';
 
 @Component({
   selector: 'app-dish-discount',
@@ -11,46 +15,65 @@ import { CurrencyPipe } from '@angular/common';
 })
 export class DishDiscountComponent {
   currentCurrency = 'EUR';
-  // TODO: Fetch this list from API
-  dishes = signal<DishDto[]>([
-    {
-      id: 29,
-      name: 'Kimchi Fried Rice',
-      category: 'Coréen',
-      price: 12,
-      available: true,
-    },
-    {
-      id: 40,
-      name: 'Ratatouille',
-      category: 'Turc',
-      price: 12,
-      available: true,
-    },
-  ]);
+  dishesRx = httpResource<Dish[]>(() => DISH_API_BASE_URL, { defaultValue: [] });
+  dishes = computed(() => this.dishesRx.value());
 
   selectedDishId = signal<number | null>(null);
 
-  // TODO: Update the unit price when the selected dish changed
-  selectedDishUnitPrice = signal(10);
+  dish = computed(() => {
+    const selectedDishId = this.selectedDishId();
+    if (selectedDishId) {
+      return this.dishes().find((dish) => +dish.id === +selectedDishId) || null;
+    }
+    return null;
+  });
 
-  // TODO: Update the quantity based on user action
-  quantity = signal(10);
+  selectedDishUnitPrice = computed(() => {
+    const dish = this.dish();
+    if (dish) {
+      return dish.price;
+    }
+    return 0;
+  });
 
-  // TODO: Update the discount when
-  // there is a discount concerning the selected dish
-  // and the current quantity match the discount interval
-  // (DiscountApiService)
-  selectedDishDiscount = signal(5);
+  quantity = signal(0);
 
-  // TODO: Update the total price based on the unit price
-  // the quantity and the discount applied if any
-  total = signal(200);
+  discountRx = httpResource<Discount | null>(
+    () => {
+      const selectedDishId = this.selectedDishId();
+      return selectedDishId ? `${DISCOUNT_API_BASE_URL}/${selectedDishId}` : '';
+    },
+    {
+      defaultValue: null,
+    },
+  );
+  discountInfos = computed(() => this.discountRx.value());
 
-  // TODO: When the selected dish changed :
-  // - reset values that need to be reset (total, quantity) :)
-  // - fetch the new selected dish discount infos form API (DiscountApiService)
+  selectedDishDiscount = computed(() => {
+    const discountInfos = this.discountInfos();
 
-  decrementQuantity() {}
-  incrementQuantity() {}
+    if (discountInfos) {
+      const quantity = this.quantity();
+      const { minQuantity, percentage } = discountInfos;
+      if (quantity >= minQuantity) {
+        const unitPrice = this.selectedDishUnitPrice();
+        const total = unitPrice * quantity;
+        return (total * percentage) / 100;
+      }
+    }
+    return 0;
+  });
+
+  total = computed(
+    () => this.quantity() * this.selectedDishUnitPrice() - this.selectedDishDiscount(),
+  );
+  decrementQuantity() {
+    this.quantity.update((previousQty) => {
+      const newQty = previousQty - 1;
+      return newQty < 0 ? 0 : newQty;
+    });
+  }
+  incrementQuantity() {
+    this.quantity.update((previousQty) => previousQty + 1);
+  }
 }
